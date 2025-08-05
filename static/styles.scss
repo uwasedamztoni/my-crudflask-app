@@ -1,0 +1,94 @@
+// color variables
+$primary-color: #3498db;
+$primary-hover-color: #2980b9;
+$success-color: #2ecc71;
+$success-hover-color: #27ae60;
+$background-color: #f0d9b5; // Light tan background like your screenshot
+$table-background: white;
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: $background-color;
+}
+
+.content {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: $table-background;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+    text-align: center;
+
+    h1 {
+        color: $primary-hover-color;
+        margin-bottom: 20px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        th {
+            background-color: $primary-hover-color;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+    }
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; // spacing between input and button
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    outline: none;
+}
+
+#btn_add {
+    background-color: $success-color;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+        background-color: $success-hover-color;
+    }
+}
+
+a {
+    display: inline-block;
+    padding: 8px 16px;
+    margin: 2px;
+    border-radius: 20px;
+    background-color: $primary-color;
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+        background-color: $primary-hover-color;
+    }
+}
